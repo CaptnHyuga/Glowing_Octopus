@@ -1,0 +1,11 @@
+## Project-level component manifest for the Air Quality app
+# This file declares dependencies for the IDF component manager.
+
+dependencies:
+  esp-idf-lib/bmp280: "==1.0.7"
+  esp-idf-lib/sht4x: "==1.0.7"
+  esp-idf-lib/sgp40: "==1.0.7"
+  esp-idf-lib/scd4x: "==1.0.7"
+  esp-idf-lib/i2cdev: ^2.0.1
+  esp-idf-lib/bme680: "==1.0.7"
+  esp-idf-lib/esp_idf_lib_helpers: "^1.4.0"

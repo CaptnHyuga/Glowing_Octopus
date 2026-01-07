@@ -1,0 +1,12 @@
+# Name,   Type, SubType, Offset,   Size,     Flags
+# Partition table optimized for ESP32-C6 4MB Flash with Matter
+# Total: 0x400000 (4MB)
+# Matter requires: NVS, OTA data, Factory NVS (DAC/PAI certs), and app partition
+# Partition table is at 0xC000, so NVS must start at 0xD000 or higher
+nvs,      data, nvs,     0xD000,   0x5000,
+nvs_keys, data, nvs_keys,0x12000,  0x1000,
+otadata,  data, ota,     0x13000,  0x2000,
+phy_init, data, phy,     0x15000,  0x1000,
+fctry,    data, nvs,     0x16000,  0xA000,
+factory,  app,  factory, 0x20000,  0x1E0000,
+ota_0,    app,  ota_0,   0x200000, 0x1E0000,

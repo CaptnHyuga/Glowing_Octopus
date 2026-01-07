@@ -1,0 +1,25 @@
+idf_component_register(
+    SRCS
+        "app_main_minimal.cpp"
+        "discovery.cpp"
+        "sensor_manager_minimal.cpp"
+        "display_manager.cpp"
+        "matter_endpoints.cpp"
+        "epaper_display.cpp"
+        "led_manager.cpp"
+    INCLUDE_DIRS
+        "include"
+    REQUIRES
+        esp_matter
+        esp_matter_console
+        esp_event
+        driver
+        esp_timer
+        nvs_flash
+        i2cdev
+        sht4x
+        sgp40
+        bmp280
+        bme680
+        led_strip
+)
